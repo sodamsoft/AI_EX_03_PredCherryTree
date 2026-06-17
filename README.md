@@ -28,3 +28,36 @@
 # 성능 평가
 <img width="702" height="717" alt="image" src="https://github.com/user-attachments/assets/07611d81-4747-4c96-8496-0f2cd0bb9f66" />
 
+  ○ MES 분석
+    . Lasso 모델의 경우 제곱 오차가 √(𝟏𝟏.𝟗) 로 평균적으로 개화일의 
+      오차가 3.45일 발생 한다는 의미 이다. 
+
+  ○ R2 분석 ( 0~1 )
+    . Lasso 모델의 경우 40%로 모델의 변동성을 표현 합니다.
+
+  ○ Lasso 변수 선택 및 계수 분석
+    . Alpha=1.0 : “일사량” 제거됨.
+    . Alpha=2.0 : “일사량”, “강수량“ 제거됨.
+    ☞  일사량은 개화시기 예측에 있어 노이즈로 작용
+<img width="1187" height="535" alt="image" src="https://github.com/user-attachments/assets/5fe17dc8-cc05-41fd-a3af-8ea21db739d5" />
+
+
+# 결론
+<img width="695" height="649" alt="image" src="https://github.com/user-attachments/assets/0c5e3c78-5beb-4459-8140-420ca751bec5" />
+
+  ○ Lasso 모델 적용 
+   - “일사량” 변수가 개화 예측에 노이즈로 작용함을 L1 규제를 통해 발견함. 
+    이를 제거했을 때 모델 설명력이 2배 이상 상승함.
+   - 단순회귀 모델 보다는 MES가 약 30% 상승 개선
+ 
+  ○ 기온의 지배적 영향
+   - 기온 계수가 가장 큰 음의 값(-2.39)을 가져, 온난화가 개화 시기를 앞
+     당기는 주원인임을 통계적으로 확인.
+
+  ○ 문제점 및 개선 방향
+   - 20여 년간의 데이터(n=24)는 표본이 너무 수가 적음. 
+   - 개화는 일조시간,토양,수분등 기상외 요인도 함께 고려 해야 한다.
+<img width="1255" height="576" alt="image" src="https://github.com/user-attachments/assets/8c997cb1-0769-4886-9a81-0bca44cdc00f" />
+
+
+
