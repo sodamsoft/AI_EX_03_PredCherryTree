@@ -39,7 +39,7 @@
     . Alpha=1.0 : “일사량” 제거됨.
     . Alpha=2.0 : “일사량”, “강수량“ 제거됨.
     ☞  일사량은 개화시기 예측에 있어 노이즈로 작용
-<img width="1187" height="535" alt="image" src="https://github.com/user-attachments/assets/5fe17dc8-cc05-41fd-a3af-8ea21db739d5" />
+<img width="717" height="138" alt="image" src="https://github.com/user-attachments/assets/79136627-0036-4b2d-a122-0685fe7a289f" />
 
 
 # 결론
@@ -57,7 +57,6 @@
   ○ 문제점 및 개선 방향
    - 20여 년간의 데이터(n=24)는 표본이 너무 수가 적음. 
    - 개화는 일조시간,토양,수분등 기상외 요인도 함께 고려 해야 한다.
-<img width="1255" height="576" alt="image" src="https://github.com/user-attachments/assets/8c997cb1-0769-4886-9a81-0bca44cdc00f" />
 
 
 
